@@ -52,3 +52,7 @@ Este arquivo descreve brevemente cada componente de UI encontrado em `src/app/co
 - **ToggleGroup:** Um grupo de botões de alternância que podem funcionar como seleção única ou múltipla. **Utilizado em:** (Adicionar locais de uso após identificação no front-end).
 - **Tooltip:** Exibe uma pequena caixa de informação quando um elemento é pressionado. **Utilizado em:** (Adicionar locais de uso após identificação no front-end).
 - **WeatherDisplay:** Um componente para buscar e exibir informações meteorológicas com base na localização. **Utilizado em:** (Adicionar locais de uso após identificação no front-end).
+- **DashboardHeader:** Cabeçalho do Dashboard com avatar (iniciais), saudação, data, papel (Administrador/Entregador), loja e botão Sair. **Utilizado em:** `DashboardScreen.tsx`.
+- **KpiCard:** Card de indicador com ícone, valor, rótulo e barra de proporção (valor/total); clicável para filtrar a lista. **Utilizado em:** `DashboardScreen.tsx`.
+- **StatusFilter:** Chips horizontais de filtro por status (Todos, Em rota, Pendente, Atrasados, Entregue, Cancelado) com contagem. **Utilizado em:** `DashboardScreen.tsx`.
+- **DashboardOrderCard:** Card do pedido com barra de status, selo de atraso, cliente, endereço, loja, entregador, previsão, distância, total e botão Ver rota com o mapa embutido (`RouteMapPreview`). **Utilizado em:** `DashboardScreen.tsx`.
